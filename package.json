@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "displayName": "Dayfox Theme",
   "description": "A VS Code theme inspired by dayfox colors",
-  "publisher": "your-publisher-name",
+  "publisher": "Andrii Yasinetsky",
   "engines": {
     "vscode": "^1.74.0"
   },
@@ -18,8 +18,8 @@
   "contributes": {
     "themes": [
       {
-        "label": "Dayfox",
-        "uiTheme": "vs-dark",
+        "label": "Dayfox - opaque",
+        "uiTheme": "vs",
         "path": "./themes/dayfox-color-theme.json"
       }
     ]
